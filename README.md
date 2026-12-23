@@ -47,6 +47,8 @@ We always mark AI-made work as AI.
 - [eran-fixer.com](https://eran-fixer.com/) — AI guides, tools and the AI brain process
 - [eranfixer.co.il](https://eranfixer.co.il/) — the arcade (all 17 games)
 - [eranfixer.com](https://eranfixer.com/) — LAYERLOOP, 3D prints and toys
+- [itch.io](https://eranfixer.itch.io/hamischakiya) — the whole arcade, also on itch.io
+- [MakerWorld](https://makerworld.com/en/@Eran_fixer) — LAYERLOOP 3D models to print at home
 
 ### More games in this series
 
@@ -86,6 +88,8 @@ python3 -m http.server 8000
 ```
 
 ואז פותחים בדפדפן את http://localhost:8000 . אפשר גם פשוט לפתוח את הקובץ `index.html` בלחיצה כפולה.
+
+**עוד:** המשחקייה כולה גם ב-[itch.io](https://eranfixer.itch.io/hamischakiya), ודגמים להדפסה ב-[MakerWorld](https://makerworld.com/en/@Eran_fixer).
 
 **שקיפות:** המשחק נבנה בעזרת בינה מלאכותית (Claude של Anthropic). הקוד והגרפיקה נוצרו עם AI, והרעיון, הדמויות והבדיקה של ערן פיקסר.
 
